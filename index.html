@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17100d">
+<meta name="description" content="CaseFile is a spooky interactive mystery game. Study the evidence, question suspects, and solve the case.">
+<title>CaseFile — Interactive Detective Game</title>
+<link rel="stylesheet" href="styles.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#app">Skip to cases</a>
+<div class="app-shell">
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="CaseFile home">
+      <span class="brand-icon" aria-hidden="true">✹</span>
+      <span><strong>Case<span>File</span></strong><small>INTERACTIVE DETECTIVE GAME</small></span>
+    </a>
+    <button class="mobile-menu" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" aria-label="Main navigation">
+      <a href="#home" data-view="home" aria-current="page"><span aria-hidden="true">⌂</span> Home</a>
+      <a href="#my-cases" data-view="my-cases"><span aria-hidden="true">▱</span> My Cases <span class="nav-count" id="active-count">0</span></a>
+      <a href="#achievements" data-view="achievements"><span aria-hidden="true">♜</span> Achievements</a>
+      <a href="#profile" data-view="profile"><span aria-hidden="true">♙</span> Profile</a>
+    </nav>
+    <div class="player-pill"><span class="status-dot"></span><span>DETECTIVE</span></div>
+  </header>
+
+  <main id="app">
+    <section class="view active" id="view-home" data-view-panel="home" aria-labelledby="page-title">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow"><span class="live-dot"></span> THE NIGHT SHIFT IS OPEN</p>
+          <h1 id="page-title">Select a Case</h1>
+          <p class="subtitle">Take on a new investigation, uncover the truth, and solve the mystery.</p>
+        </div>
+        <div class="desk-stamp" aria-hidden="true"><span>CONFIDENTIAL</span><strong>CASE<br>FILES</strong><span>EST. 1924</span></div>
+      </div>
+      <div class="case-carousel" aria-label="Available cases">
+        <button class="carousel-arrow previous" type="button" aria-label="Previous cases">‹</button>
+        <div class="case-grid" id="case-grid"></div>
+        <button class="carousel-arrow next" type="button" aria-label="Next cases">›</button>
+      </div>
+      <div class="home-bottom">
+        <div class="desk-tip"><span class="tip-mark" aria-hidden="true">i</span><p><strong>Detective's note</strong><span>Keep your eyes on the details. The smallest clue can change everything.</span></p></div>
+        <p class="case-count" id="case-count">3 investigations / evidence first, answers later</p>
+      </div>
+    </section>
+
+    <section class="view" id="view-my-cases" data-view-panel="my-cases" aria-labelledby="my-cases-title" hidden>
+      <div class="page-heading compact">
+        <div><p class="eyebrow">YOUR PRIVATE FILE CABINET</p><h1 id="my-cases-title">My Cases</h1><p class="subtitle">Pick up where you left off. Your progress stays on this device.</p></div>
+      </div>
+      <div class="saved-list" id="saved-cases"></div>
+    </section>
+
+    <section class="view" id="view-achievements" data-view-panel="achievements" aria-labelledby="achievements-title" hidden>
+      <div class="page-heading compact">
+        <div><p class="eyebrow">A RECORD OF YOUR WORK</p><h1 id="achievements-title">Achievements</h1><p class="subtitle">Every sharp observation brings you one step closer.</p></div>
+      </div>
+      <div class="achievement-grid" id="achievement-grid"></div>
+    </section>
+
+    <section class="view" id="view-profile" data-view-panel="profile" aria-labelledby="profile-title" hidden>
+      <div class="page-heading compact">
+        <div><p class="eyebrow">DETECTIVE'S DESK</p><h1 id="profile-title">Your Profile</h1><p class="subtitle">A quiet place to keep track of your investigations.</p></div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar" aria-hidden="true">?</div>
+        <div><p class="eyebrow">FIELD OPERATIVE</p><h2>Detective</h2><p>No account needed. Your case progress is saved only in this browser.</p></div>
+        <button class="button button-outline" id="reset-progress" type="button">Clear saved progress</button>
+      </div>
+    </section>
+
+    <section class="case-view" id="case-view" aria-labelledby="case-title" hidden>
+      <div class="case-toolbar">
+        <button class="back-link" type="button" id="back-to-cases">← All cases</button>
+        <span class="case-toolbar-status"><span class="status-dot"></span> ACTIVE INVESTIGATION</span>
+      </div>
+      <div class="investigation-header">
+        <div><p class="eyebrow" id="case-number"></p><h1 id="case-title"></h1><p class="subtitle" id="case-summary"></p></div>
+        <div class="difficulty-stamp" id="case-difficulty"></div>
+      </div>
+      <div class="investigation-layout">
+        <div class="investigation-main">
+          <section class="file-panel case-brief" aria-labelledby="brief-title">
+            <div class="panel-top"><span class="panel-label">THE BRIEF</span><span class="paperclip" aria-hidden="true">⌁</span></div>
+            <h2 id="brief-title">What happened?</h2>
+            <p id="case-briefing"></p>
+            <p class="warning-note"><strong>OBJECTIVE</strong><span>Piece together the evidence. Name who is responsible and explain how you know.</span></p>
+          </section>
+          <section class="investigation-section" aria-labelledby="suspects-title">
+            <div class="section-title"><div><p class="eyebrow">PERSONS OF INTEREST</p><h2 id="suspects-title">The Suspects</h2></div></div>
+            <div class="suspect-grid" id="suspect-grid"></div>
+          </section>
+          <section class="investigation-section" aria-labelledby="evidence-title">
+            <div class="section-title"><div><p class="eyebrow">COLLECTED CLUES</p><h2 id="evidence-title">Evidence Board</h2></div><p class="evidence-progress"><span id="evidence-open-count">0</span>/<span id="evidence-total-count">0</span> examined</p></div>
+            <div class="evidence-grid" id="evidence-grid"></div>
+          </section>
+          <section class="file-panel solve-panel" aria-labelledby="solve-title">
+            <div class="panel-top"><span class="panel-label">MAKE YOUR DEDUCTION</span><span class="panel-case-no" id="solve-case-number"></span></div>
+            <h2 id="solve-title">Who did it?</h2>
+            <p id="solve-instruction">Study the evidence before naming your suspect. Your first guess is not your final answer.</p>
+            <form id="solve-form">
+              <fieldset><legend class="sr-only">Choose the responsible suspect</legend><div class="suspect-options" id="suspect-options"></div></fieldset>
+              <button class="button solve-button" id="solve-submit" type="submit" disabled>Examine every clue first</button>
+            </form>
+            <p class="answer-feedback" id="answer-feedback" role="status" aria-live="polite"></p>
+            <div class="hint-area"><button class="text-button" type="button" id="hint-button">Need a hint? <span aria-hidden="true">↗</span></button><div class="hint-card" id="hint-card" hidden><span class="eyebrow">A NUDGE FROM THE FILE</span><p id="hint-text"></p></div></div>
+            <div class="case-solved" id="case-solved" hidden>
+              <div class="solved-stamp">CASE<br>CLOSED</div>
+              <div><p class="eyebrow">THE TRUTH, AT LAST</p><h3 id="solution-title"></h3><p id="solution-copy"></p><div class="lesson-box"><strong>DETECTIVE'S TAKEAWAY</strong><p id="solution-lesson"></p></div><button class="button button-outline" id="next-case" type="button">Choose another case →</button></div>
+            </div>
+          </section>
+        </div>
+        <aside class="detective-sidebar">
+          <section class="sidebar-card">
+            <p class="eyebrow">YOUR FIELD NOTES</p><h2>Think like a detective.</h2>
+            <ol><li><span>01</span>Build a timeline from the clues.</li><li><span>02</span>Separate facts from assumptions.</li><li><span>03</span>Look for the detail that doesn't belong.</li></ol>
+          </section>
+          <p class="sidebar-whisper">“The truth is rarely pure and never simple.”</p>
+          <p class="save-note"><span class="status-dot"></span> Progress saves automatically on this device.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><span>CASEFILE <b>✹</b> FIELD OFFICE</span><span>KEEP YOUR WITS ABOUT YOU</span></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
