@@ -29,16 +29,13 @@ None. GitHub Pages serves the static app files; the browser handles navigation, 
 
 Open `index.html` in a browser. There is no build step, package manager, or server dependency.
 
-## Publish as an application
+## Published application
 
-This project is independent from the portfolio website and is ready to publish as its own GitHub Pages site:
+Play the live game: **[CaseFile — open the application](https://oo238-star.github.io/Mystery-Game/)**
 
-1. Create a new **public** GitHub repository named `casefile-mystery`.
-2. Add the files in this folder to the repository and push them to the `main` branch.
-3. In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, and save.
-4. GitHub Pages should publish the app at `https://oo238-star.github.io/casefile-mystery/`. It may take a few minutes after the first deployment. The link will not be live until the separate GitHub repository exists and Pages is enabled.
+Source repository: [oo238-star/Mystery-Game](https://github.com/oo238-star/Mystery-Game). GitHub Pages is enabled from the `main` branch at the repository root.
 
-The app does not have a server, accounts, or sync. The published URL can be opened on any computer, while save progress stays in that browser on that device.
+The project is separate from the portfolio website. The published URL can be opened on any computer. There is no server, account, or cross-device sync; save progress stays in the browser on the device where it was played.
 
 ## Files
 
