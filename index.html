@@ -37,14 +37,21 @@
         </div>
         <div class="desk-stamp" aria-hidden="true"><span>CONFIDENTIAL</span><strong>CASE<br>FILES</strong><span>EST. 1924</span></div>
       </div>
+      <div class="night-controls">
+        <p>THE HOUSE IS QUIET. IT MAY NOT STAY THAT WAY.</p>
+        <div>
+          <button class="atmosphere-toggle" id="haunt-toggle" type="button" aria-pressed="false">Summon the mist <span aria-hidden="true">◉</span></button>
+          <button class="atmosphere-toggle sound-toggle" id="sound-toggle" type="button" aria-pressed="false">Ambient sound: off <span aria-hidden="true">♫</span></button>
+        </div>
+      </div>
       <div class="case-carousel" aria-label="Available cases">
-        <button class="carousel-arrow previous" type="button" aria-label="Previous cases">‹</button>
+        <button class="carousel-arrow previous" type="button" aria-label="Previous cases" disabled>‹</button>
         <div class="case-grid" id="case-grid"></div>
         <button class="carousel-arrow next" type="button" aria-label="Next cases">›</button>
       </div>
       <div class="home-bottom">
         <div class="desk-tip"><span class="tip-mark" aria-hidden="true">i</span><p><strong>Detective's note</strong><span>Keep your eyes on the details. The smallest clue can change everything.</span></p></div>
-        <p class="case-count" id="case-count">3 investigations / evidence first, answers later</p>
+        <div class="case-index"><p class="case-count" id="case-count">9 investigations / evidence first, answers later</p><p class="case-position" id="case-position" aria-live="polite">Cases 1–3 of 9</p></div>
       </div>
     </section>
 
@@ -127,6 +134,7 @@
   </main>
   <footer class="footer"><span>CASEFILE <b>✹</b> FIELD OFFICE</span><span>KEEP YOUR WITS ABOUT YOU</span></footer>
 </div>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="spectral-veil" id="spectral-veil" aria-hidden="true"><span class="apparition"><i></i><i></i></span></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

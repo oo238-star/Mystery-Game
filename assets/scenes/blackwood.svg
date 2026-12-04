@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#111a2b"/><stop offset="1" stop-color="#647082"/></linearGradient>
+    <radialGradient id="moon"><stop stop-color="#f3dfb2"/><stop offset=".36" stop-color="#d8c99e" stop-opacity=".8"/><stop offset="1" stop-color="#d5c899" stop-opacity="0"/></radialGradient>
+    <linearGradient id="house" x2="0" y2="1"><stop stop-color="#40302d"/><stop offset="1" stop-color="#161416"/></linearGradient>
+    <linearGradient id="fog" x2="0" y2="1"><stop stop-color="#9ca1aa" stop-opacity="0"/><stop offset="1" stop-color="#a8a6a0" stop-opacity=".32"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v450H0z"/>
+  <circle cx="615" cy="93" r="115" fill="url(#moon)"/>
+  <circle cx="615" cy="93" r="42" fill="#e2d5b2"/>
+  <path fill="#11151a" d="M0 247 80 152l42 54 62-104 67 146 55-77 76 101 73-126 58 116 75-103 61 81 70-89 81 118v181H0z"/>
+  <path fill="url(#house)" stroke="#100f12" stroke-width="9" d="m168 282 228-169 237 169v168H168z"/>
+  <path fill="#211c1c" stroke="#705344" stroke-width="5" d="m135 278 261-191 265 191-18 17-247-178-241 178z"/>
+  <path fill="#151416" d="M211 264h94v204h-94zm275 0h93v204h-93z"/>
+  <path fill="#d58a48" opacity=".8" d="M230 287h42v57h-42zm277 0h43v57h-43z"/>
+  <path fill="#f3bf72" opacity=".48" filter="url(#glow)" d="M224 278h54v81h-54zm270 0h57v81h-57z"/>
+  <path fill="#100f11" stroke="#815f46" stroke-width="7" d="M351 326q45-91 90 0v122h-90z"/>
+  <path fill="#050607" d="M0 380h800v70H0z"/>
+  <path fill="url(#fog)" d="M0 282h800v168H0z"/>
+  <path fill="none" stroke="#a9b0ba" stroke-opacity=".4" stroke-width="3" d="M38 321h184m255-23h281M0 365h171m429-13h200"/>
+  <path fill="#171414" d="M0 390 67 315l15 12-29 123H0m800-107-79-95-15 13 34 202h60"/>
+  <path fill="#bba88b" opacity=".22" d="m548 232 12-52 10 52m-307 27 9-44 10 44"/>
+</svg>

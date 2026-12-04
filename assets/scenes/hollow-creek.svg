@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="night" x2="0" y2="1"><stop stop-color="#111725"/><stop offset=".7" stop-color="#39404a"/><stop offset="1" stop-color="#171a21"/></linearGradient>
+    <linearGradient id="train" x2="0" y2="1"><stop stop-color="#33404a"/><stop offset=".2" stop-color="#6e342d"/><stop offset="1" stop-color="#251918"/></linearGradient>
+    <linearGradient id="fog" x2="0" y2="1"><stop stop-color="#d7d4cb" stop-opacity=".02"/><stop offset="1" stop-color="#d1c9b8" stop-opacity=".37"/></linearGradient>
+    <radialGradient id="lamp"><stop stop-color="#ffd484"/><stop offset=".2" stop-color="#d27d48"/><stop offset="1" stop-color="#d27d48" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#night)" d="M0 0h800v450H0z"/>
+  <path fill="#0d1117" d="M0 0h137L80 146 0 233zm800 0H663l57 146 80 87z"/>
+  <path fill="#0a0c11" d="M0 0h800v38H0z"/>
+  <path fill="#13161d" d="M114 38h572v196H114z"/>
+  <path fill="#6d736f" d="m251 40 145 185 155-187h18L413 254h-39L235 39z" opacity=".45"/>
+  <path fill="url(#train)" stroke="#130f10" stroke-width="9" d="M73 174h718v203H73z"/>
+  <path fill="#131519" d="M99 197h599v103H99z"/>
+  <path fill="#b7a17b" stroke="#271b18" stroke-width="9" d="M124 213h121v78H124zm158 0h121v78H282zm158 0h121v78H440zm158 0h76v78h-76z"/>
+  <path fill="#30343c" d="M134 222h101v60H134zm158 0h101v60H292zm158 0h101v60H450zm158 0h66v60h-66z"/>
+  <path fill="#f1c179" opacity=".75" d="M177 226h18v50h-18zm158 0h18v50h-18zm159 0h18v50h-18z"/>
+  <path fill="#8a603c" d="M58 350h743v30H58z"/>
+  <path fill="#101216" d="M98 372h30l-11 60H88zm609 0h31l18 60h-40z"/>
+  <circle cx="96" cy="203" r="74" fill="url(#lamp)"/>
+  <path fill="#13100f" stroke="#927456" stroke-width="6" d="M47 176h80v73H47z"/>
+  <path fill="url(#fog)" d="M0 286h800v164H0z"/>
+  <path fill="none" stroke="#b4c0c5" stroke-opacity=".5" stroke-width="4" d="M0 341h203m205-18h252M33 384h245m284-10h238"/>
+  <path fill="#3c444e" d="M0 411q179-29 351 0t449-4v43H0z"/>
+</svg>

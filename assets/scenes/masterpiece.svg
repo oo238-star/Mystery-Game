@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="room" x2="0" y2="1"><stop stop-color="#1b1922"/><stop offset="1" stop-color="#100f12"/></linearGradient>
+    <linearGradient id="spot" x2="0" y2="1"><stop stop-color="#edd7a0" stop-opacity=".35"/><stop offset="1" stop-color="#d1a96b" stop-opacity="0"/></linearGradient>
+    <linearGradient id="canvas" x2="1" y2="1"><stop stop-color="#242b37"/><stop offset=".48" stop-color="#677078"/><stop offset="1" stop-color="#35232b"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <path fill="url(#room)" d="M0 0h800v450H0z"/>
+  <path fill="#211c1c" d="M0 0h88v450H0zm712 0h88v450h-88z"/>
+  <path fill="#382922" d="M99 35h42v353h-42zm560 0h42v353h-42zM142 62h517v22H142zM142 347h517v26H142z"/>
+  <path fill="#b39463" opacity=".28" filter="url(#glow)" d="M302 0h195l147 420H163z"/>
+  <path fill="url(#spot)" d="M340 0h120l205 421H131z"/>
+  <path fill="#9b794b" d="M282 101h236v247H282z"/>
+  <path fill="#30241b" d="M298 117h204v216H298z"/>
+  <path fill="#17202b" d="M311 130h178v190H311z"/>
+  <path fill="url(#canvas)" d="M311 130h178v190H311z"/>
+  <path fill="#131518" d="m311 293 44-81 29 37 37-77 68 111v37H311z"/>
+  <path fill="#aa8050" opacity=".6" d="M365 274h53v46h-53z"/>
+  <path fill="#f3d9a1" opacity=".34" d="M385 252h17v18h-17z"/>
+  <path fill="none" stroke="#c1a06b" stroke-width="5" d="M274 92h252v265H274z"/>
+  <path fill="#171515" d="M0 389h800v61H0z"/>
+  <path fill="#30241d" d="M121 373h558v19H121z"/>
+  <path fill="#56432d" d="m336 393 18 57H243l31-57zm137 0 18 57H391l29-57z"/>
+  <circle cx="399" cy="47" r="9" fill="#eed6a1"/>
+  <path fill="#ead1a0" opacity=".24" filter="url(#glow)" d="M370 40h60v20h-60z"/>
+  <path fill="#bd6551" opacity=".8" d="m400 350 10-20 8 20-8 9z"/>
+</svg>
