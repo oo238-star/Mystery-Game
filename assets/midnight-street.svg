@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b1827"/><stop offset=".65" stop-color="#315057"/><stop offset="1" stop-color="#77908a"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#d8e7c4" stop-opacity=".4"/><stop offset="1" stop-color="#a4d9cc" stop-opacity="0"/></radialGradient>
+    <radialGradient id="amber"><stop stop-color="#ffc16c" stop-opacity=".55"/><stop offset="1" stop-color="#ffc16c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="road" x2="0" y2="1"><stop stop-color="#394e4e"/><stop offset="1" stop-color="#091519"/></linearGradient>
+    <linearGradient id="fog"><stop stop-color="#9fc1b7" stop-opacity="0"/><stop offset=".5" stop-color="#9fc1b7" stop-opacity=".28"/><stop offset="1" stop-color="#9fc1b7" stop-opacity="0"/></linearGradient>
+    <pattern id="rain" width="91" height="88" patternUnits="userSpaceOnUse"><path d="m25 0-13 31m65 22-12 30" stroke="#c6e6df" stroke-opacity=".15"/></pattern>
+    <pattern id="brick" width="46" height="28" patternUnits="userSpaceOnUse"><path d="M0 0h46M0 14h46M23 0v14M0 14v14" stroke="#8ca39b" stroke-opacity=".09"/></pattern>
+    <g id="window"><path d="M0 0h19v34H0z" fill="#efb96d"/><path d="M9 0v34M0 16h19" stroke="#17262a" stroke-width="3"/></g>
+    <g id="bat"><path d="M-28 4Q-22-14-7-4L0-11 7-4Q22-14 28 4Q16-1 13 9L0 2-13 9Q-16-1-28 4" fill="#0b1a23"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1440v420H0z"/>
+  <ellipse cx="975" cy="100" rx="270" ry="230" fill="url(#halo)"/>
+  <circle cx="975" cy="100" r="67" fill="#dae1bb"/>
+  <g fill="#93aaa0" opacity=".3"><circle cx="953" cy="77" r="16"/><circle cx="995" cy="119" r="23"/><circle cx="944" cy="117" r="10"/></g>
+  <path d="M0 218h57v-60l26-21 26 21v51h39v-85h44v70h30v-35h33v66h56v-56l39-31 40 31v44h69v-92h30v-26h20v26h30v95h56v-48h38v-37h32v37h24v50h55v-67l35-33 35 33v61h67v-37h40v-55h42v91h75v-58h37v-49h44v49h28v46h51v-61h49v67h59v-32h40v-74h41v94h63v-45h49v128H0Z" fill="#20383e"/>
+  <!-- Crooked manor and its iron fence. -->
+  <path d="M77 321V164l-25 4 73-81 70 68-23 2v46h45V99l-20 5 43-79 42 78-17-4v102h45v-46l-18 2 62-65 65 80-24-3v155Z" fill="#0b1c23" stroke="#5b7270" stroke-width="2"/>
+  <path d="M79 320V170h94v150m44 0V103h48v217m45 0V172h85v148" fill="url(#brick)"/>
+  <use href="#window" x="111" y="178"/><use href="#window" x="237" y="125"/><use href="#window" x="341" y="189"/><use href="#window" x="108" y="247"/><use href="#window" x="346" y="255"/>
+  <path d="M213 325v-59a29 29 0 0 1 58 0v59" fill="#050d13"/><path d="M229 278h25v44h-25z" fill="#b57542" opacity=".45"/>
+  <g stroke="#09171d" stroke-width="5"><path d="M0 314h430M0 338h430M16 294v66m25-73v73m25-80v80m25-67v67m25-70v70m25-66v66m25-72v72m25-69v69m100-60v60m25-71v71m25-68v68m25-72v72m25-64v64m25-66v66"/></g>
+  <!-- Narrow shops disappear into the mist. -->
+  <path d="M1085 325V140l79-31 78 32v184m-13 0V78l119-28 92 41v247" fill="#112229" stroke="#52696a" stroke-width="2"/>
+  <path d="M1087 145h153v180h-153zm144-60h209v253h-209z" fill="url(#brick)"/>
+  <use href="#window" x="1115" y="166"/><use href="#window" x="1177" y="166"/><use href="#window" x="1270" y="114"/><use href="#window" x="1362" y="114"/><use href="#window" x="1362" y="191"/>
+  <path d="M1106 254h114v61h-114z" fill="#6d7964" opacity=".6"/><path d="M1163 254v61m-57-30h114" stroke="#12242a" stroke-width="6"/>
+  <path d="M1096 225h135v29h-135z" fill="#182d32" stroke="#a68f67"/>
+  <text x="1163" y="245" text-anchor="middle" fill="#cfbc92" font-family="monospace" font-size="13" letter-spacing="3">CURIOSITIES</text>
+  <path d="m0 353 668-51 772 43v75H0Z" fill="url(#road)"/>
+  <g stroke="#93aba1" opacity=".18"><path d="m655 317-253 103m290-100 112 100m-47-100 375 100M211 376h1025M0 405h1440M448 346h516"/></g>
+  <path d="M0 305Q300 270 668 319T1440 288v59Q1100 329 720 359T0 345Z" fill="url(#fog)"/>
+  <!-- A warm gaslight and an investigator on the rain-slick street. -->
+  <ellipse cx="540" cy="209" rx="130" ry="170" fill="url(#amber)"/>
+  <path d="M540 177v183m-17 0h34m-27-183-7-47h34l-7 47zm-13-51 23-23 23 23Z" fill="#101c22" stroke="#09151b" stroke-width="5"/>
+  <path d="m529 135 5 34h12l5-34Z" fill="#ffd58e"/>
+  <path d="m524 370 34 0 43 50h-124Z" fill="#c3a06a" opacity=".1"/>
+  <ellipse cx="793" cy="384" rx="75" ry="10" fill="#061117" opacity=".7"/>
+  <g fill="#08151d" stroke="#63807c" stroke-width="1.5">
+    <path d="m769 227 8-27 30 3 9 27 20 7-80-2Z"/>
+    <path d="m778 237 3 23 18 9 13-30"/>
+    <path d="m780 258-24 20-15 75 29 2 2 29h15l6-47 8 47h16l-5-32 22-5-22-72-15-15-7 15Z"/>
+    <path d="m758 284-15 38-18-9-6 10 31 18 22-38"/>
+  </g>
+  <circle cx="714" cy="303" r="14" stroke="#b6ad86" stroke-width="4"/><path d="m723 314 10 13" stroke="#b6ad86" stroke-width="5"/>
+  <use href="#bat" transform="translate(836 78) rotate(-12) scale(.7)"/><use href="#bat" transform="translate(1101 57) rotate(14) scale(.5)"/><use href="#bat" transform="translate(1076 108) rotate(-9) scale(.35)"/>
+  <!-- Bare branches frame the scene. -->
+  <g stroke="#07161d" stroke-linecap="round"><path d="M-10 410 28 255 38 113 14-9m16 222 85-85 28-93M33 152 94 67 91-9m-65 267 132-62 60-69M1445 419l-31-196 9-118 27-105m-31 192-90-61-45-87m133 214-85-45-49-7" stroke-width="13"/><path d="m111 130 65-20 31-47M94 68l55-39m9 167 21-60m-64-8-9-49m1223 52-56-9-32-34m91 125-31-60" stroke-width="5"/></g>
+  <path fill="url(#rain)" d="M0 0h1440v420H0z"/>
+</svg>

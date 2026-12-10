@@ -36,7 +36,7 @@ body {
   color: var(--cream);
   background-color: var(--night);
   background:
-    linear-gradient(90deg, rgba(12, 10, 10, .64), rgba(12, 10, 10, .28) 24%, rgba(12, 10, 10, .25) 76%, rgba(12, 10, 10, .62)),
+    linear-gradient(90deg, rgba(8, 18, 22, .32), rgba(12, 10, 10, .18) 24%, rgba(12, 10, 10, .18) 76%, rgba(8, 18, 22, .32)),
     linear-gradient(180deg, rgba(12, 10, 10, .25), rgba(12, 10, 10, .09) 43%, rgba(8, 8, 10, .5)),
     radial-gradient(ellipse at 50% 44%, rgba(16, 13, 14, .08), rgba(8, 8, 10, .42) 82%),
     url("assets/detective-office.svg") center / cover fixed,
@@ -48,7 +48,7 @@ body {
 body.haunted {
   background-color: #100d0d;
   background:
-    linear-gradient(90deg, rgba(15, 8, 10, .64), rgba(15, 8, 10, .28) 24%, rgba(15, 8, 10, .25) 76%, rgba(15, 8, 10, .62)),
+    linear-gradient(90deg, rgba(15, 8, 10, .4), rgba(15, 8, 10, .18) 24%, rgba(15, 8, 10, .18) 76%, rgba(15, 8, 10, .4)),
     linear-gradient(180deg, rgba(17, 7, 9, .3), rgba(12, 8, 10, .12) 43%, rgba(8, 8, 10, .51)),
     radial-gradient(ellipse at 87% 68%, rgba(120, 27, 35, .21), transparent 39%),
     url("assets/detective-office.svg") center / cover fixed,
@@ -229,6 +229,67 @@ button:disabled { cursor: not-allowed; }
 
 main { flex: 1; }
 .view { padding-top: 48px; }
+
+/* Decorative scenery stays separate from the investigation controls. */
+#view-home { padding-top: 26px; }
+.midnight-scene {
+  position: relative;
+  height: clamp(190px, 26vw, 340px);
+  overflow: hidden;
+  margin-bottom: 23px;
+  border: 1px solid rgba(160, 185, 166, .35);
+  border-radius: 4px;
+  background: #12252e url("assets/midnight-street.svg") center / cover no-repeat;
+  box-shadow: 0 18px 50px #0007, 0 0 45px #6cafa014;
+  isolation: isolate;
+  pointer-events: none;
+}
+.midnight-scene::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #07131a22, transparent 55%, #07131acc);
+  content: "";
+}
+.midnight-scene::after {
+  position: absolute;
+  inset: 45% -20% -25%;
+  background: radial-gradient(ellipse at 25% 70%, #b4d8c935, transparent 48%), radial-gradient(ellipse at 70% 65%, #c6d4bd30, transparent 50%);
+  animation: district-fog 18s ease-in-out infinite alternate;
+  content: "";
+}
+.scene-caption {
+  position: absolute;
+  z-index: 1;
+  bottom: 17px;
+  left: 22px;
+  color: #dbddc2;
+  font: .58rem/1.6 var(--mono);
+  letter-spacing: .21em;
+  text-shadow: 0 2px 5px #000;
+}
+.scene-caption b { margin-inline: 9px; color: #e8ac68; }
+body.haunted .midnight-scene { border-color: #a66f61; }
+body.haunted .midnight-scene::after { opacity: .9; background-color: #b4d8c914; }
+#view-home .page-heading {
+  border-radius: 4px;
+  background: radial-gradient(ellipse, #10191be8, #15151499 65%, transparent);
+}
+.night-controls > p { color: #c5b49c; text-shadow: 0 1px 4px #000; }
+.topbar, .footer { background: linear-gradient(90deg, transparent, #101819bb 30%, #101819bb 70%, transparent); }
+.investigation-header, .section-title { text-shadow: 0 2px 6px #000, 0 0 20px #000; }
+@keyframes district-fog {
+  from { transform: translateX(-5%); opacity: .55; }
+  to { transform: translateX(5%); opacity: 1; }
+}
+@media (max-width: 700px) {
+  #view-home { padding-top: 18px; }
+  .midnight-scene { height: 200px; background-position: 61% center; margin-bottom: 18px; }
+  .scene-caption { left: 12px; bottom: 12px; max-width: calc(100% - 24px); font-size: .45rem; letter-spacing: .1em; }
+  .scene-caption b { margin-inline: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .midnight-scene::after { animation: none; }
+}
 .page-heading {
   position: relative;
   display: flex;
