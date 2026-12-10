@@ -1,6 +1,6 @@
 # CaseFile — Interactive Detective Game
 
-CaseFile is a spooky mystery game built with plain HTML, CSS, and JavaScript. Review nine richly illustrated case files, inspect clues, compare suspect timelines, and explain your deduction. The interface follows the provided detective case-file reference, with optional spectral effects and browser-generated ambient audio.
+CaseFile is a spooky mystery game built with plain HTML, CSS, and JavaScript. Review nine richly illustrated case files, inspect clues, compare suspect timelines, and explain your deduction. The interface follows the provided detective case-file reference, with an illustrated midnight investigation-room backdrop, optional spectral effects, and browser-generated ambient audio.
 
 ## Main user flow
 
@@ -43,3 +43,4 @@ The project is separate from the portfolio website. The published URL can be ope
 - `styles.css`: Responsive, spooky case-file visual theme.
 - `game.js`: Case content, clue flow, hints, deductions, achievements, and local progress.
 - `assets/scenes/`: Original spooky SVG illustrations used for the case cards.
+- `assets/detective-office.svg`: Original detective-office scene used as the atmospheric page background.
