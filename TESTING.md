@@ -1,0 +1,33 @@
+# Deployed-site test results
+
+- Execution date: December 10, 2026.
+- Site tested: https://oo238-star.github.io/Mystery-Game/?v=c1b2987
+- Deployed revision: `c1b2987` (moonlit detective street and drifting fog).
+- Method: browser interaction through Playwright on the public HTTPS deployment, with DOM, accessibility state, image decoding, and computed-style checks. These were executed tests, not proposed test cases or local-file tests.
+- Viewports: desktop 1440 × 1000; mobile emulation 390 × 844.
+- Starting state: the deployed site's browser session showed My Cases 0; Blackwood Manor had no reviewed clues and was unsolved. Tests ran in the order below and shared that session.
+- Result: **15 passed, 0 failed** within the checks described below.
+
+| ID | Item under test | Steps executed | Expected result | Actual result | Status |
+| --- | --- | --- | --- | --- | --- |
+| TC-01 | Deployed home page and new artwork | Open the deployed URL; set the desktop viewport; inspect the title, heading, rendered cards, and page width; load and decode the midnight-street SVG from the deployed site. | Home page displays Select a Case, three desktop case cards, and loadable artwork without horizontal overflow. | Title was CaseFile — Interactive Detective Game; heading was Select a Case; three cards rendered; the SVG decoded successfully with a positive natural width; no horizontal overflow. | PASS |
+| TC-02 | Carousel forward navigation | From Cases 1–3, click Next cases. | The next three cases appear and Previous cases becomes enabled. | Position changed to Cases 4–6 of 9; Ashwood House, Hollow Creek, and The Knocking Room appeared; Previous cases was enabled. | PASS |
+| TC-03 | Carousel backward navigation and first-page boundary | From Cases 4–6, click Previous cases; inspect the position and Previous button. | The first three cases return; Previous cases is disabled at the beginning. | Position returned to Cases 1–3 of 9 and Previous cases was disabled. | PASS |
+| TC-04 | Mist toggle state | Click Summon the mist; inspect its pressed state and the body class; click the toggle again. | Enabling mist sets the toggle to pressed and enables the haunted theme; disabling it clears the pressed state. | On: aria-pressed was true and the body class was haunted. After the second click: aria-pressed was false and the button returned to Summon the mist. | PASS |
+| TC-05 | Opening an investigation | Click The Blackwood Manor case card. | The Blackwood Manor investigation opens with its suspects and evidence. | The route became #case/blackwood; the title was The Blackwood Manor; three suspect articles and four evidence articles rendered. | PASS |
+| TC-06 | Deduction gate before reviewing clues | In the newly opened Blackwood case, inspect the reviewed count and deduction button before opening evidence. | Zero clues are reviewed and submission is disabled until every clue is examined. | Reviewed count was 0 of 4; the button read EXAMINE EVERY CLUE FIRST and was disabled. | PASS |
+| TC-07 | Hint reveal | Click Need a hint in the Blackwood investigation. | A case-specific hint becomes visible. | The hint card became visible and read: “Cross-check what each person said against the written timeline. Which account has a time that cannot be true?” | PASS |
+| TC-08 | Evidence expansion and unique review counting | Open The study window; record the reviewed count; close and reopen the same clue. | The clue detail appears and the clue is counted only once. | The detail explained the undisturbed window latch and rain streaks. The count became 1 and remained 1 after closing and reopening; the evidence button was expanded. | PASS |
+| TC-09 | Deduction gate after reviewing all clues | After TC-08, open The key ledger, The wax seal, and The owner's note; inspect the count and submit button. | All four clues are marked examined and deduction submission becomes available. | The count reached 4 of 4; the button changed to SUBMIT YOUR DEDUCTION and was enabled. | PASS |
+| TC-10 | Incorrect deduction and retry | Select Thomas Reed and click Submit your deduction. | An incorrect-answer message appears; the case stays unsolved and the player can retry. | Feedback read: “That theory does not account for every clue. Revisit the timeline and the physical evidence.” The form remained visible and the solved panel remained hidden. | PASS |
+| TC-11 | Correct deduction and solution | After the incorrect attempt, select Beatrice Vale and submit. | The case closes, its explanation appears, and the deduction form is hidden. | Feedback read: “Your deduction fits. The case is closed.” The solution heading was “Beatrice took the journal.” The solved panel was visible and the form was hidden. | PASS |
+| TC-12 | Progress persistence across reload | Reload the deployed page while on the solved Blackwood investigation. | The four reviewed clues and solved state persist. | After reload, the reviewed count remained 4; the solved panel remained visible with “Beatrice took the journal.” | PASS |
+| TC-13 | My Cases reflects completion | After reload, click My Cases in the desktop navigation. | The completed Blackwood case is listed as solved and can be reviewed. | My Cases listed CASE 01, The Blackwood Manor, Case solved, and REVIEW FILE →. | PASS |
+| TC-14 | Mobile layout and navigation | Return Home; set viewport to 390 × 844; inspect page width and cards; click Menu, then Profile. | Home fits the viewport with one case card; Menu opens navigation; Profile opens and the menu closes. | Width was 390 with no horizontal overflow and one case card. Menu aria-expanded became true; Your Profile became visible; menu aria-expanded returned to false. | PASS |
+| TC-15 | Reduced-motion support | Return Home using the brand link; emulate prefers-reduced-motion: reduce; inspect the decorative fog pseudo-element's computed animation. | The reduced-motion preference disables the decorative drifting-fog animation. | The reduced-motion media query matched and the midnight-scene ::after animation-name was none. | PASS |
+
+## Scope and reproducibility
+
+These results cover the stated browser checks, not every supported browser or every investigation. Only Blackwood Manor was solved end to end. Mobile testing used viewport emulation, not a physical phone. Audio playback, clearing saved progress, and a full accessibility audit were not tested.
+
+To repeat the sequence, use a fresh browser profile with no saved progress for this site, start at the deployed URL, and run the rows in order. TC-05 through TC-13 depend on the state established by preceding tests. The test session ends with Blackwood Manor solved in that browser's local storage; no account or server-side player data was changed.
